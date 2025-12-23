@@ -1,0 +1,2511 @@
+{
+  "messages": [
+    {
+      "id": "msg_1752561089514",
+      "conversation_id": "conv_1752561089492",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:31:29.514114Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561091063",
+      "conversation_id": "conv_1752561089492",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+  "content": "Hello Captain! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:31:31.063180Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752561661749_c49f",
+      "conversation_id": "conv_1752561661734_2a01",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:41:01.749647Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561663310_255c",
+      "conversation_id": "conv_1752561661734_2a01",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+  "content": "Hello Captain! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:41:03.310792Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752561679539_d8c5",
+      "conversation_id": "conv_1752561661734_2a01",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "I am facing some issue in my classes can u help?",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:41:19.539876Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561683375_98b1",
+      "conversation_id": "conv_1752561661734_2a01",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I understand you need specialized help. Let me connect you with one of our human agents who can assist you better.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:41:23.375785Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561703066_8f50",
+      "conversation_id": "conv_1752561661734_2a01",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "No i want to chat with you?",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:41:43.066626Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561707822_44cd",
+      "conversation_id": "conv_1752561661734_2a01",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+  "content": "Okay, Captain!  What specific issue are you having with your Interactly classes?  To help me assist you, could you please describe the problem you're encountering?  Knowing more details will help me guide you or direct you to the appropriate resources.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:41:47.822544Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561732430_e510",
+      "conversation_id": "conv_1752561732430_ccc4",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "not able to open learning path",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:42:12.430480Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561732784_de13",
+      "conversation_id": "conv_1752561732748_22e9",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "not able to open learning path",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:42:12.784448Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561738109_5cae",
+      "conversation_id": "conv_1752561732748_22e9",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Captain, I'm Gem!  I'm sorry you're having trouble accessing your learning path. To help me assist you, could you please tell me:\n\n1. What exactly happens when you try to open it? (e.g., error message, blank page)\n2. What device and browser are you using?\n\nThis information will help me troubleshoot the issue. If the problem persists, please contact human support for further assistance.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:42:18.109013Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752561738792_a55e",
+      "conversation_id": "conv_1752561732430_ccc4",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Captain, I'm Gem!  I'm sorry you're having trouble accessing your learning path. To help me assist you, could you please tell me:\n\n1. What exactly happens when you try to open it? (e.g., error message, blank page)\n2. What device and browser are you using?\n\nThis information will help me troubleshoot the issue.  If the problem persists, please contact human support for further assistance.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:42:18.792929Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562395257_1267",
+      "conversation_id": "conv_1752562395257_c305",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "Learning path is not good.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:53:15.257873Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562399195_a12c",
+      "conversation_id": "conv_1752562395257_c305",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Captain, I'm Gem!  I'm sorry to hear you're unhappy with your learning path. Could you tell me more about what specifically isn't working for you?  Knowing this will help me assist you better.  Perhaps we can explore different teacher options or class types within your Basic plan.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:53:19.195755Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562629540_2d03",
+      "conversation_id": "conv_1752562629540_557d",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Not able to open the class link.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:57:09.540073Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562629581_5403",
+      "conversation_id": "conv_1752562629569_916d",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Not able to open the class link.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:57:09.581326Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562633743_40a3",
+      "conversation_id": "conv_1752562629540_557d",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1, I'm Gem!  I'm sorry you're having trouble accessing your class link.  Could you please tell me:\n\n1. Which class are you trying to access? (Date and time)\n2. What error message, if any, are you seeing?\n3. What browser and device are you using?\n\nThis information will help me assist you better. If the problem persists, please contact human support.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:57:13.743324Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562635459_375c",
+      "conversation_id": "conv_1752562629569_916d",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1, I'm Gem!  I'm sorry you're having trouble accessing your class link.  Could you please tell me:\n\n1. Which class are you trying to access (date and time)?\n2. What error message, if any, are you seeing?\n3. What device and browser are you using?\n\nThis information will help me assist you better.  If the problem persists, please contact human support.",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:57:15.459538Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562742979_cbd8",
+      "conversation_id": "conv_1752562742979_445b",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:59:02.979096Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562743009_bbe2",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:59:03.009950Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562744526_3a1e",
+      "conversation_id": "conv_1752562742979_445b",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:59:04.526285Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562744557_12c5",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T06:59:04.557193Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562896266_7675",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "how are you?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:01:36.266764Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562897304_044c",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:01:37.304975Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562909354_7308",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "how are you?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:01:49.354419Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562910380_f4fd",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:01:50.380853Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562940441_21eb",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "facing some issue?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:02:20.441808Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562942845_6642",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I understand you need specialized help. Let me connect you with one of our human agents who can assist you better.",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:02:22.845404Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752562954744_4eb2",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "i want to chat with u",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:02:34.744104Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752562959446_94d6",
+      "conversation_id": "conv_1752562743004_e0e1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1!  I'm happy to chat. What Interactly-related question or issue can I help you with today?  Do you have questions about booking classes, your account, or our different class types (Routine or Occasional)?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:02:39.446467Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752565301343_894b",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:41:41.343752Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565302904_ddca",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:41:42.904354Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565312227_45ca",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "How are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:41:52.227585Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565313270_9a07",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:41:53.270900Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565324125_18e2",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "I am facing some issue with class?",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:42:04.125767Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565328107_3417",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I understand you need specialized help. Let me connect you with one of our human agents who can assist you better.",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:42:08.107104Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565336503_bce7",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "I want to chat with you!",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:42:16.503438Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752565340562_18c5",
+      "conversation_id": "conv_1752565301330_2e70",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Okay test-f1, I'm happy to chat!  To best assist you, could you please describe the issue you're experiencing with your class?  Knowing more details (e.g., teacher's name, class time, specific problem) will help me understand and potentially offer solutions.",
+      "message_type": "text",
+      "created_at": "2025-07-15T07:42:20.562934Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752569310262_0f92",
+      "conversation_id": "conv_1752569310216_8cd9",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-15T08:48:30.262582Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752569312171_c12d",
+      "conversation_id": "conv_1752569310216_8cd9",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Captain! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T08:48:32.171676Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752569334327_f476",
+      "conversation_id": "conv_1752569310216_8cd9",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "how are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-15T08:48:54.327470Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752569335459_65f9",
+      "conversation_id": "conv_1752569310216_8cd9",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Captain! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T08:48:55.459985Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752569361510_0478",
+      "conversation_id": "conv_1752569310216_8cd9",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "how are you?",
+      "message_type": "text",
+      "created_at": "2025-07-15T08:49:21.510962Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752569362642_b261",
+      "conversation_id": "conv_1752569310216_8cd9",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Captain! I'm Gem, your Interactly assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-15T08:49:22.642728Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752573251404_dd92",
+      "conversation_id": "conv_1752573251402_0621",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "Hi my name is Captain. I need to talk to you can i ?",
+      "message_type": "text",
+      "created_at": "2025-07-15T09:54:11.404974Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752573345086_cbb3",
+      "conversation_id": "conv_1752573251402_0621",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm experiencing technical difficulties. Let me connect you with a human agent who can help you better.",
+      "message_type": "text",
+      "created_at": "2025-07-15T09:55:45.086163Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752573733620_314f",
+      "conversation_id": "conv_1752573733600_8034",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "hi i need some help",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:02:13.620621Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752573734498_4867",
+      "conversation_id": "conv_1752573733600_8034",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm experiencing technical difficulties. Let me connect you with a human agent.",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:02:14.498556Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752574309584_c806",
+      "conversation_id": "conv_1752574309572_4986",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "hi there!",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:11:49.584166Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752574319872_639b",
+      "conversation_id": "conv_1752574309572_4986",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Captain! How can I help you improve your English today? Are you looking to book a class, understand how your plan works, or something else? Just let me know!",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:11:59.872931Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752574352326_7612",
+      "conversation_id": "conv_1752574309572_4986",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "I m facing some issue in booking the classes can you help pleasE?",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:12:32.326684Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752574357410_8208",
+      "conversation_id": "conv_1752574309572_4986",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I understand you need specialized help. Let me connect you with one of our human agents who can assist you better.",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:12:37.410149Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752574945218_0e6b",
+      "conversation_id": "conv_1752574945206_77af",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "Hi there",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:22:25.218355Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752574954491_f7a6",
+      "conversation_id": "conv_1752574945206_77af",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Captain! Welcome to Interactly support. How can I help you improve your English today? Are you having any trouble accessing the platform, booking a class, or something else? Let me know what's on your mind!",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:22:34.492809Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752574976169_1976",
+      "conversation_id": "conv_1752574945206_77af",
+      "sender_id": "user_d5c86544",
+      "sender_type": "user",
+      "content": "I am facing some issue in booking the calss. can you please help me here?",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:22:56.169539Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752574984972_74f9",
+      "conversation_id": "conv_1752574945206_77af",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm having some technical difficulties at the moment. Could you please repeat your question? I'm here to help you with any questions about Interactly.",
+      "message_type": "text",
+      "created_at": "2025-07-15T10:23:04.972538Z",
+      "read": true
+    },
+    {
+      "id": "msg_1752654422898_9620",
+      "conversation_id": "conv_1752654422898_4039",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi there!",
+      "message_type": "text",
+      "created_at": "2025-07-16T08:27:02.898066Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752654433962_40b3",
+      "conversation_id": "conv_1752654422898_4039",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1! Welcome to Interactly support. How can I help you improve your English today? Are you having trouble accessing the platform, understanding how to book a class, or something else? Let me know and I'll do my best to assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T08:27:13.962303Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752654469375_7cc9",
+      "conversation_id": "conv_1752654422898_4039",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Yes, I'm having an issue in my boking class",
+      "message_type": "text",
+      "created_at": "2025-07-16T08:27:49.375427Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752654478117_1908",
+      "conversation_id": "conv_1752654422898_4039",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Okay, test-f1, I understand you're having an issue booking a class. To help me understand the problem better, could you tell me more about what's happening?\n\nFor example:\n\n*   **What type of class are you trying to book?** (Routine or Occasional)\n*   **What's the specific issue you're encountering?** (e.g., seeing an error message, can't find available teachers, credit issue)\n*   **What steps have you already taken?**\n\nKnowing these details will help me give you the most accurate and helpful advice! Let's get you into a class.",
+      "message_type": "text",
+      "created_at": "2025-07-16T08:27:58.117991Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752660746541_714e",
+      "conversation_id": "conv_1752660746541_7237",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "I wnat to explore your service can i?",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:12:26.541296Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752660755461_2bd5",
+      "conversation_id": "conv_1752660746541_7237",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1, I'm Gem, your support assistant! I'd be happy to help you explore Interactly.\n\nTo best guide you, could you tell me what you're most interested in learning about? For example, are you curious about:\n\n*   **How our online 1-to-1 English classes work?**\n*   **The types of classes we offer (Routine or Occasional)?**\n*   **How our credit system works for booking classes?**\n*   **The features of our Student Portal?**\n*   **Or something else entirely?**\n\nKnowing what you'd like to explore will help me give you the most relevant information. Let me know!",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:12:35.461733Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752661099947_eed8",
+      "conversation_id": "conv_1752661099947_9fa7",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "I want to explore the interactly services?",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:18:19.947294Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752661109347_c800",
+      "conversation_id": "conv_1752661099947_9fa7",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1, I can certainly help you explore Interactly's services!\n\nInteractly offers online 1-to-1 English classes with native teachers, available 24/7. We have two types of classes: Routine Classes, which are regular and scheduled, and Occasional Classes, which offer more flexibility. You can book these classes using our credit system.\n\nWith your Basic plan, you have access to all our teachers and class types. You can track your progress and see your learning statistics in the Student Portal. We also offer specialized classes for interview, exam, and meeting preparation.\n\nIs there anything specific you'd like to know more about, like the different class types, how the credit system works, or how to access the Student Portal?",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:18:29.347957Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752661531946_46d0",
+      "conversation_id": "conv_1752661531940_0635",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi there!",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:25:31.946935Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752661540270_cf5b",
+      "conversation_id": "conv_1752661531940_0635",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1! Welcome to Interactly support. How can I help you improve your English today? Are you having trouble with booking a class, accessing the student portal, or something else? I'm here to assist you!",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:25:40.270139Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752661804834_92e0",
+      "conversation_id": "conv_1752661804834_5f02",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:30:04.834734Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752661814701_a1b0",
+      "conversation_id": "conv_1752661804834_5f02",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm having some technical difficulties at the moment. Could you please repeat your question? I'm here to help you with any questions about Interactly.",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:30:14.701883Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662036994_a5ec",
+      "conversation_id": "conv_1752662036991_adf4",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:33:56.994796Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662093343_5e43",
+      "conversation_id": "conv_1752662036991_adf4",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:34:53.343266Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662113259_d907",
+      "conversation_id": "conv_1752662113259_672b",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:35:13.259149Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662433353_1e48",
+      "conversation_id": "conv_1752662433340_3646",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:40:33.353563Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662442021_82e2",
+      "conversation_id": "conv_1752662433340_3646",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm having some technical difficulties at the moment. Could you please repeat your question? I'm here to help you with any questions about Interactly.",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:40:42.021385Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662509077_c809",
+      "conversation_id": "conv_1752662509077_51a7",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:41:49.077773Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662516909_ccfd",
+      "conversation_id": "conv_1752662509077_51a7",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  Welcome to Interactly! I'm Gem, your support assistant. How can I help you today?  Are you having trouble booking a class, accessing the Student Portal, or perhaps something else entirely?  Let me know what's on your mind so I can assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:41:56.909671Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662568322_7140",
+      "conversation_id": "conv_1752662568322_0c94",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:42:48.322936Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662622855_d350",
+      "conversation_id": "conv_1752662622855_f17f",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:43:42.855545Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662635682_0ee8",
+      "conversation_id": "conv_1752662622855_f17f",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  I'm Gem, your Interactly support assistant. How can I help you today?  To best assist you, could you please tell me a little more about what you need? Are you having trouble booking a class, accessing the student portal, or perhaps something else entirely?",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:43:55.698586Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662656426_0f94",
+      "conversation_id": "conv_1752662622855_f17f",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "I need some information about boooking classes?",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:44:16.426945Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752662670936_cf55",
+      "conversation_id": "conv_1752662622855_f17f",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  To help you book a class, I need a little more information.  What type of class are you interested in – a Routine Class (regular schedule) or an Occasional Class (flexible scheduling)?  Do you have a preferred teacher or time zone in mind?\n\nAlso, to book a class, you'll need sufficient credit in your Interactly account. You can check your current credit balance in the Student Portal.  If you need to add credit, you can do so through the payment section of the portal.  Let me know your answers to these questions, and I can guide you through the booking process step-by-step.  We can also discuss your learning goals if that would be helpful in choosing the right class type and teacher.",
+      "message_type": "text",
+      "created_at": "2025-07-16T10:44:30.936377Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752668059665_c69f",
+      "conversation_id": "conv_1752668059665_130e",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:14:19.665846Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752668774857_8904",
+      "conversation_id": "conv_1752668774857_09a0",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:26:14.857661Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752668803547_6c19",
+      "conversation_id": "conv_1752668774857_09a0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  Welcome to Interactly!  I'm Gem, your support assistant. How can I help you today?  Are you having trouble booking a class, accessing the student portal, or perhaps something else entirely?  Let me know how I can assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:26:43.547755Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669006229_8605",
+      "conversation_id": "conv_1752669006224_caf1",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hello",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:30:06.229124Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669046268_0d65",
+      "conversation_id": "conv_1752669006224_caf1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello there! Welcome to Interactly!  How can I help you today?  I'm Gem, your dedicated support assistant, and I'm here to ensure you have a fantastic experience with our English classes.  To best assist you, could you please tell me a little more about what you need? Are you having trouble booking a class, accessing your student portal, or perhaps something else entirely?",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:30:46.268878Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669277694_8480",
+      "conversation_id": "conv_1752669277694_39bb",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:34:37.694374Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669286114_9767",
+      "conversation_id": "conv_1752669277694_39bb",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  Welcome to Interactly! I'm Gem, your support assistant. How can I help you today?  Are you having trouble booking a class, accessing the student portal, or perhaps something else entirely?  Let me know what's on your mind so I can assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:34:46.114263Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669389440_ffc7",
+      "conversation_id": "conv_1752669389440_16e6",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:36:29.440843Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669398075_5175",
+      "conversation_id": "conv_1752669389440_16e6",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  Welcome to Interactly! I'm Gem, your support assistant. How can I help you today?  Are you having trouble booking a class, accessing your student portal, or perhaps something else entirely?  Let me know how I can assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:36:38.075309Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669409191_2a7d",
+      "conversation_id": "conv_1752669389440_16e6",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "how are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:36:49.191513Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669420112_bcd1",
+      "conversation_id": "conv_1752669389440_16e6",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great and ready to assist you!  Thank you for asking. How can I help you with your Interactly experience today?  Are you looking to book a class, perhaps having trouble logging in, or need help with something else related to your account or lessons? Let me know!",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:37:00.112619Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669659233_4ba1",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi how are u doing?",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:40:59.233837Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669676647_313b",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there! I'm doing great, thank you for asking.  How can I help you with your Interactly experience today?  I'm here to assist you with anything from booking classes to troubleshooting technical issues. Let me know what's on your mind!",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:41:16.647246Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669907116_3a33",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "I need some help in booking classes.",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:45:07.116612Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752669916649_ab21",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Great! I'd be happy to help you book a class. To best assist you, could you tell me a bit more about what you need?  For example:\n\n* **What type of class are you looking for?** (Routine or Occasional)  Routine classes are regular, scheduled lessons, while Occasional classes offer more flexibility.\n* **What's your preferred level?** (Beginner, Intermediate, Advanced)  This helps me find a teacher who's a good fit for you.\n* **What are your availability preferences?** (Days of the week, times of day)  Knowing your schedule helps me find suitable class times.\n* **Do you have any specific learning goals?** (e.g., conversation practice, business English, exam preparation) This helps me match you with a teacher specializing in your needs.\n\nOnce I have this information, I can guide you through the booking process on the Student Portal.  If you're unsure about using the Student Portal, I can walk you through the steps.  Let's find the perfect class for you!",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:45:16.649135Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670265737_274f",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Thanks",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:51:05.737291Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670275011_e5d6",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Great!  I'm ready to help. To get started, could you please answer the questions I previously asked?  Knowing your preferred class type (Routine or Occasional), level (Beginner, Intermediate, Advanced), availability, and learning goals will allow me to efficiently guide you through the booking process on the Interactly Student Portal.  The more information you provide, the better I can assist you in finding the perfect class.  Let's find your ideal English learning experience!",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:51:15.011272Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670335905_f5b6",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Thanks for the help",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:52:15.905107Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670343528_7a30",
+      "conversation_id": "conv_1752669659229_97e0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm having some technical difficulties at the moment. Could you please repeat your question? I'm here to help you with any questions about Interactly.",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:52:23.528302Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670650736_cd7f",
+      "conversation_id": "conv_1752670650734_28a6",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T12:57:30.736482Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670849684_c87a",
+      "conversation_id": "conv_1752670849682_7dc7",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T13:00:49.684442Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752670858001_4753",
+      "conversation_id": "conv_1752670849682_7dc7",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi there!  Welcome to Interactly! I'm Gem, your support assistant. How can I help you today?  Are you looking to book a class, having trouble with the Student Portal, or perhaps need assistance with something else? Let me know, and I'll do my best to assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T13:00:58.001267Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752680961984_f90c",
+      "conversation_id": "conv_1752680961984_53b4",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T15:49:21.984693Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752680970743_1a99",
+      "conversation_id": "conv_1752680961984_53b4",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1!  Welcome to Interactly!  I'm Gem, your support assistant. How can I help you today?  I understand you have a Basic plan. Is there anything specific you'd like assistance with, such as booking a class, accessing the Student Portal, understanding your credits, or something else entirely?  Let me know how I can assist you!",
+      "message_type": "text",
+      "created_at": "2025-07-16T15:49:30.743362Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752683888244_8b15",
+      "conversation_id": "conv_1752683888244_2845",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi there !",
+      "message_type": "text",
+      "created_at": "2025-07-16T16:38:08.244857Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752684210448_ba23",
+      "conversation_id": "conv_1752684210439_4468",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T16:43:30.448880Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752684268926_1903",
+      "conversation_id": "conv_1752684210439_4468",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello test-f1!  Welcome to Interactly!  I'm Gem, your support assistant. How can I help you today?  I understand you have a \"Basic\" plan. Is there anything specific you'd like assistance with, such as booking a class, accessing the Student Portal, understanding your credits, or perhaps something else entirely?  Let me know how I can assist you!",
+      "message_type": "text",
+      "created_at": "2025-07-16T16:44:28.926433Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752684284036_44ed",
+      "conversation_id": "conv_1752684210439_4468",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "How are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-16T16:44:44.036641Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752684364357_1072",
+      "conversation_id": "conv_1752684210439_4468",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thank you for asking, test-f1!  And how are you today? I'm ready to assist you with anything Interactly-related.  Is there anything you need help with regarding your English classes, accessing the Student Portal, or managing your credits? Perhaps you'd like to book a class or have questions about our Routine or Occasional class options?  Let me know how I can be of service!",
+      "message_type": "text",
+      "created_at": "2025-07-16T16:46:04.357157Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752685939002_eef6",
+      "conversation_id": "conv_1752685939002_cd6c",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:12:19.002089Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752685939002_8355",
+      "conversation_id": "conv_1752685939002_cd6c",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello! I'm Gem, your Interactly support assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:12:19.002089Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752685968733_f8a2",
+      "conversation_id": "conv_1752685968731_834d",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:12:48.733490Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752685968733_9c49",
+      "conversation_id": "conv_1752685968731_834d",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello! I'm Gem, your Interactly support assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:12:48.733490Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752686519530_ded0",
+      "conversation_id": "conv_1752686519527_e983",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:21:59.530637Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752686519534_b252",
+      "conversation_id": "conv_1752686519527_e983",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello! I'm Gem, your Interactly support assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:21:59.534646Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752686543399_c75a",
+      "conversation_id": "conv_1752685968731_834d",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "how are you doing today?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:22:23.399095Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752686543429_0447",
+      "conversation_id": "conv_1752685968731_834d",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello! I'm Gem, your Interactly support assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:22:23.429693Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752686553078_4051",
+      "conversation_id": "conv_1752685968731_834d",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "i need some help",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:22:33.078585Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752686553090_04c3",
+      "conversation_id": "conv_1752685968731_834d",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello! I'm Gem, your Interactly support assistant. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:22:33.090472Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688097020_28b7",
+      "conversation_id": "conv_1752688097020_f286",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:48:17.020617Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688103246_1274",
+      "conversation_id": "conv_1752688097020_f286",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi test-f1! Welcome to Interactly!  I'm Gem, your support assistant. How can I help you make the most of your Interactly experience today?  Is there anything specific you'd like assistance with, such as booking a class, accessing the student portal, or understanding your plan details?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:48:23.246472Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688140067_e7f3",
+      "conversation_id": "conv_1752688097020_f286",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "how are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:49:00.067903Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688146014_24c3",
+      "conversation_id": "conv_1752688097020_f286",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thank you for asking, test-f1!  And how are you?  I'm ready to assist you with anything you need regarding your Interactly account and classes.  Is there anything I can help you with today? Perhaps you'd like to book a class, check your progress, or have a question about your Basic plan?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:49:06.014791Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688215556_8af7",
+      "conversation_id": "conv_1752688215554_91e4",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hola",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:50:15.556748Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688227155_75f7",
+      "conversation_id": "conv_1752688215554_91e4",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hola test-f1!  Bienvenido a Interactly. ¿En qué puedo ayudarte hoy?  Estoy aquí para asegurarme de que tengas la mejor experiencia posible con nuestras clases de inglés.  Dime, ¿qué te trae por aquí?  ¿Tienes alguna pregunta sobre tu plan Basic, necesitas ayuda para reservar una clase, o quizás tienes algún problema con el portal del estudiante?",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:50:27.155109Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688339782_0388",
+      "conversation_id": "conv_1752688339782_0a3a",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi sir!",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:52:19.782333Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752688355708_d59c",
+      "conversation_id": "conv_1752688339782_0a3a",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj!  Welcome to Interactly! I'm Gem, your support assistant. How can I help you today?  Is there anything specific you need assistance with regarding your English classes or the Interactly platform?  Perhaps you have a question about scheduling a class, accessing the student portal, or understanding your credit balance?  Let me know and I'll do my best to assist you.",
+      "message_type": "text",
+      "created_at": "2025-07-16T17:52:35.708582Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752730328492_88a0",
+      "conversation_id": "conv_1752730328480_f85f",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T05:32:08.492321Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752730337927_b4c7",
+      "conversation_id": "conv_1752730328480_f85f",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj! Welcome to Interactly!  I'm Gem, your support assistant. How can I help you today?  I'm here to assist you with anything related to your Interactly English classes.  To best help you, could you please tell me a bit more about what you need assistance with?  For example, are you having trouble booking a class, accessing the Student Portal, understanding your credit balance, or something else entirely?",
+      "message_type": "text",
+      "created_at": "2025-07-17T05:32:17.927618Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752730354870_6fd5",
+      "conversation_id": "conv_1752730328480_f85f",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "yeah i need some assitance in booking class can you please help?",
+      "message_type": "text",
+      "created_at": "2025-07-17T05:32:34.870046Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752730360502_0a75",
+      "conversation_id": "conv_1752730328480_f85f",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm having some technical difficulties at the moment. Could you please repeat your question? I'm here to help you with any questions about Interactly.",
+      "message_type": "text",
+      "created_at": "2025-07-17T05:32:40.502909Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748720054_4be0",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:38:40.054328Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748726654_226e",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj!  Welcome to Interactly! How can I help you today?  I'm Gem, your dedicated support assistant.  I understand you're on the Basic plan.  Is there anything specific you need assistance with, such as booking a class, accessing the student portal, or understanding your credits?  Let me know how I can assist you!",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:38:46.654968Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748736906_4624",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "I need some help in bookin g class can you help?",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:38:56.906296Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748744468_2132",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj,\n\nI'd be happy to help you book a class! To assist you best, could you tell me:\n\n1. **What type of class are you looking for?** (Routine or Occasional)  Routine classes are scheduled regularly, while Occasional classes offer more flexibility.\n\n2. **What's your preferred time and day?** Knowing your availability helps me find suitable teachers and slots.\n\n3. **What are your learning goals?**  This helps me recommend a teacher specializing in your needs (e.g., interview prep, general conversation, exam preparation).\n\nOnce I have this information, I can guide you through the booking process on the Student Portal.  If you're having trouble accessing the portal, please let me know your login details (email and password) – but remember to keep these details private in future communication.  We can troubleshoot that first if needed.",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:39:04.468299Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748757933_8fb7",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Thanks for the help.",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:39:17.933864Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748764920_3131",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Great!  I'm glad I could help.  To recap, I need your answers to these three questions to help you book a class:\n\n1. **Type of class:** Routine or Occasional?\n2. **Preferred time and day:** When are you available?\n3. **Learning goals:** What do you hope to achieve with these classes?\n\nOnce I have this information, I can show you how to find and book a class using your credits within the Student Portal.  Let me know when you have the answers!",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:39:24.920230Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748795932_ba4c",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "I dont want to book now will let you know when i've these details.",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:39:55.940681Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748802852_f315",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Okay, Tanuj, I understand.  There's no pressure to book a class right now.  Just let me know when you have the answers to those three questions: the type of class you'd prefer (Routine or Occasional), your preferred time and day, and your learning goals.\n\nIn the meantime, you can explore the Interactly Student Portal at your convenience.  There you can browse teacher profiles and get a feel for the different teaching styles available.  Remember, we offer both Routine (regularly scheduled) and Occasional (flexible) classes to fit your schedule.  If you have any questions about the portal or anything else before you're ready to book, please don't hesitate to ask!",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:40:02.852007Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748811584_448d",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Sure",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:40:11.585451Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752748818714_2336",
+      "conversation_id": "conv_1752748720054_6deb",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj,\n\nIs there anything I can help you with today?  Perhaps you've had some time to think about the type of class, your availability, and your learning goals?  Even if you haven't finalized those details, I'm happy to answer any questions you might have about Interactly's services.  For example, are you curious about the differences between Routine and Occasional classes, or would you like help navigating the Student Portal?  I'm here to assist you in any way I can.",
+      "message_type": "text",
+      "created_at": "2025-07-17T10:40:18.714087Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752750057436_0e02",
+      "conversation_id": "conv_1752750057420_7583",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "Hola",
+      "message_type": "text",
+      "created_at": "2025-07-17T11:00:57.436862Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752750066438_021c",
+      "conversation_id": "conv_1752750057420_7583",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hola test-f1, ¡bienvenido a Interactly!  ¿En qué puedo ayudarte hoy?  Estoy aquí para asegurarme de que tengas la mejor experiencia posible con nuestras clases de inglés.  Dime, ¿qué te trae por aquí? ¿Tienes alguna pregunta sobre tu plan Basic, necesitas reservar una clase, o tienes algún problema con el portal del estudiante?",
+      "message_type": "text",
+      "created_at": "2025-07-17T11:01:06.438374Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752750127789_1678",
+      "conversation_id": "conv_1752750057420_7583",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "no puedo agendar una clase",
+      "message_type": "text",
+      "created_at": "2025-07-17T11:02:07.789085Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752750139673_6395",
+      "conversation_id": "conv_1752750057420_7583",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Entiendo que tienes problemas para agendar una clase, test-f1.  Para ayudarte mejor, necesito un poco más de información. ¿Qué sucede exactamente cuando intentas agendar una clase?  ¿Recibes algún mensaje de error? ¿Has intentado con diferentes fechas y horarios?  ¿Puedes describirme el proceso paso a paso que sigues para intentar agendar la clase?\n\nMientras tanto, te recomiendo que compruebes lo siguiente:\n\n1. **Tu saldo de créditos:** Asegúrate de tener suficientes créditos en tu cuenta para reservar la clase. Puedes revisar tu saldo en el portal del estudiante.\n2. **Disponibilidad del profesor:** Los profesores tienen horarios específicos.  Intenta buscar en diferentes días y horarios para ver si hay alguna disponibilidad.\n3. **Conexión a internet:** Una conexión a internet estable es crucial para el correcto funcionamiento del portal. Asegúrate de tener una buena conexión.\n4. **Navegador web:**  Intenta acceder al portal con un navegador diferente (Chrome, Firefox, Safari, etc.) para descartar problemas con tu navegador actual.  Asegúrate de que tu navegador esté actualizado.\n\nSi después de revisar estos puntos sigues teniendo problemas, por favor, describe el mensaje de error que recibes (si lo hay) y los pasos exactos que has seguido para intentar agendar la clase.  Con más detalles, podré ayudarte mejor.",
+      "message_type": "text",
+      "created_at": "2025-07-17T11:02:19.673710Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752750275560_6bf4",
+      "conversation_id": "conv_1752750057420_7583",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "si, he probado con diferentes horarios, pero me sale un error de que esta ocupado",
+      "message_type": "text",
+      "created_at": "2025-07-17T11:04:35.560682Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752750283403_8d87",
+      "conversation_id": "conv_1752750057420_7583",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Entiendo que te aparece un mensaje de error indicando que el horario está ocupado, incluso después de probar con diferentes opciones, test-f1.  Esto puede deberse a varias razones:\n\n1. **Alta demanda:** Es posible que el profesor que deseas esté muy solicitado y todos sus horarios estén reservados.  Te sugiero que intentes buscar profesores diferentes o revises la disponibilidad en días y horarios menos comunes.\n\n2. **Actualización de la disponibilidad:**  A veces, la información de disponibilidad en el portal puede tardar unos minutos en actualizarse. Intenta recargar la página del portal del estudiante (pulsa F5 o el botón de recargar en tu navegador) y vuelve a intentarlo.\n\n3. **Error temporal del sistema:** Si el problema persiste, podría tratarse de un error temporal en el sistema.  Intenta acceder al portal más tarde o desde otro navegador (Chrome, Firefox, Safari, etc.)  Asegúrate de que tu navegador esté actualizado.\n\n4. **Filtro de búsqueda:** Verifica que tus filtros de búsqueda (nivel de inglés, tipo de clase, etc.) no estén limitando demasiado las opciones disponibles.  Intenta ampliar los filtros para ver más opciones.\n\nSi después de probar estas sugerencias sigues teniendo problemas para reservar una clase, por favor, describe con la mayor precisión posible el mensaje de error que aparece (incluyendo cualquier código de error) y los pasos exactos que has seguido.  Una captura de pantalla del mensaje de error también sería muy útil.  Con más información, podré ayudarte a identificar la causa del problema.",
+      "message_type": "text",
+      "created_at": "2025-07-17T11:04:43.403963Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772027216_9ce5",
+      "conversation_id": "conv_1752772027203_2c52",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:07:07.216179Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772050029_a53e",
+      "conversation_id": "conv_1752772049972_a069",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:07:30.029522Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772050988_9495",
+      "conversation_id": "conv_1752772027203_2c52",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your virtual assistant at Interactly. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:07:30.988541Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772083165_ad0b",
+      "conversation_id": "conv_1752772083125_eb46",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:08:03.165335Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772084918_5148",
+      "conversation_id": "conv_1752772084895_da3a",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:08:04.918486Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772091355_8558",
+      "conversation_id": "conv_1752772049972_a069",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm Ari, your virtual assistant at Interactly. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:08:11.355606Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772092259_0fb9",
+      "conversation_id": "conv_1752772083125_eb46",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm Ari, your virtual assistant at Interactly. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:08:12.259439Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772094749_3a21",
+      "conversation_id": "conv_1752772084895_da3a",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm Ari, your virtual assistant at Interactly. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:08:14.749118Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772407515_370a",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:13:27.515211Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772415060_bc5f",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm Ari, your virtual assistant at Interactly. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:13:35.060812Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772643990_1660",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "I want to talk to human agent?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:17:23.990034Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772689861_3110",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "I want to talk to human agent",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:18:09.861023Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772865455_d8bc",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Perfect! I'm glad I could help you. If you have any other questions in the future, don't hesitate to contact us.",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:21:05.455619Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772865482_b53d",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:21:05.482232Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772902778_1cd6",
+      "conversation_id": "conv_1752772902760_8933",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:21:42.778146Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772911125_6663",
+      "conversation_id": "conv_1752772911034_87f8",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:21:51.125584Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772912045_c7a4",
+      "conversation_id": "conv_1752772902760_8933",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your virtual assistant at Interactly. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:21:52.045923Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772920817_70b0",
+      "conversation_id": "conv_1752772920772_ab8f",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:22:00.821151Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772921804_020b",
+      "conversation_id": "conv_1752772911034_87f8",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your virtual assistant at Interactly. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:22:01.804056Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772993705_9377",
+      "conversation_id": "conv_1752772993673_5752",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:23:13.705734Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752772994692_7461",
+      "conversation_id": "conv_1752772920772_ab8f",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your virtual assistant at Interactly. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:23:14.692450Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773008401_568b",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your virtual assistant at Interactly. How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:23:28.401126Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773054756_715e",
+      "conversation_id": "conv_1752772920772_ab8f",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Was I able to resolve your question?\n                    \nPlease respond:\n• ✅ Yes, resolved\n• ❌ No, I need more help",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:24:14.756045Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773068440_cb7e",
+      "conversation_id": "conv_1752772407505_45fe",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Was I able to resolve your question?\n                    \nPlease respond:\n• ✅ Yes, resolved\n• ❌ No, I need more help",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:24:28.440045Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773156478_edab",
+      "conversation_id": "conv_1752773156460_3647",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:25:56.478057Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773156754_9cf5",
+      "conversation_id": "conv_1752773156460_3647",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I've created a ticket (#ticket_b623bd9d) for your inquiry. A support agent will contact you soon.",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:25:56.754713Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773185376_b4b2",
+      "conversation_id": "conv_1752773185362_5d84",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:26:25.376007Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752773185657_02f0",
+      "conversation_id": "conv_1752773185362_5d84",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I've created a ticket (#ticket_20d8c788) for your inquiry. A support agent will contact you soon.",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:26:25.657488Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774019980_3798",
+      "conversation_id": "conv_1752774019980_ad69",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:40:19.980404Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774021067_649c",
+      "conversation_id": "conv_1752774019980_ad69",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your Interactly assistant. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:40:21.067627Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774030879_0efe",
+      "conversation_id": "conv_1752774019980_ad69",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "how are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:40:30.879362Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774173708_dc95",
+      "conversation_id": "conv_1752774019980_ad69",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thanks! How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:42:53.715740Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774233753_d992",
+      "conversation_id": "conv_1752774019980_ad69",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Was my response helpful? Reply 'yes' if you're satisfied or 'no' if you need more help.",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:43:53.753361Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774233757_d1d2",
+      "conversation_id": "conv_1752774233757_0ef5",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:43:53.757284Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774310508_3bdb",
+      "conversation_id": "conv_1752774310508_e1c6",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:45:10.508618Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774311578_c4aa",
+      "conversation_id": "conv_1752774310508_e1c6",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your Interactly assistant. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:45:11.578571Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774325342_b3a8",
+      "conversation_id": "conv_1752774310508_e1c6",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "how are doing?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:45:25.342179Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774335005_f2d8",
+      "conversation_id": "conv_1752774310508_e1c6",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thanks! How can I assist you today?",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:45:35.005232Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774347656_d5cc",
+      "conversation_id": "conv_1752774310508_e1c6",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "i want to talk to human",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:45:47.656116Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752774347697_1d7e",
+      "conversation_id": "conv_1752774310508_e1c6",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm connecting you with a human agent right now. Please wait a moment.",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:45:47.697918Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752775124358_8c16",
+      "conversation_id": "conv_1752775124358_eef5",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:58:44.358193Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752775139897_0e30",
+      "conversation_id": "conv_1752775124358_eef5",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-17T17:58:59.897837Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752811884794_bd26",
+      "conversation_id": "conv_1752811884794_17f1",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "Hi",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:11:24.794385Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752811886002_9370",
+      "conversation_id": "conv_1752811884794_17f1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello 8Seva! I'm Ari, your Interactly assistant. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:11:26.002000Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752811916743_28f7",
+      "conversation_id": "conv_1752811884794_17f1",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "how are you?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:11:56.743909Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752811922903_fe14",
+      "conversation_id": "conv_1752811884794_17f1",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm Ari, your virtual assistant at Interactly. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:12:02.913279Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812137354_3b81",
+      "conversation_id": "conv_1752812137352_6cac",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "hi there!",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:15:37.354737Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812143597_2b29",
+      "conversation_id": "conv_1752812137352_6cac",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi!  How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:15:43.597387Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812162019_4f22",
+      "conversation_id": "conv_1752812137352_6cac",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "I need some assistance in booking class?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:16:02.019924Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812170376_ec21",
+      "conversation_id": "conv_1752812137352_6cac",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Sure!  Please tell me your preferred date and time.  I'll check teacher availability.",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:16:10.376153Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812190064_9ab3",
+      "conversation_id": "conv_1752812137352_6cac",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "can you connect me with human agent please?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:16:30.064819Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812190189_948f",
+      "conversation_id": "conv_1752812137352_6cac",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm connecting you with a human agent right now. Please wait a moment.",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:16:30.189116Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812974012_90d0",
+      "conversation_id": "conv_1752812974005_43d0",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:29:34.012450Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812980608_d1ed",
+      "conversation_id": "conv_1752812974005_43d0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi!  How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:29:40.608598Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812989954_2677",
+      "conversation_id": "conv_1752812974005_43d0",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "how are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:29:49.954404Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752812995602_574c",
+      "conversation_id": "conv_1752812974005_43d0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thanks! How can I assist you today?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:29:55.602890Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752813008470_c608",
+      "conversation_id": "conv_1752812974005_43d0",
+      "sender_id": "user_0bbb1a67",
+      "sender_type": "user",
+      "content": "can you connect me with human agent?",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:30:08.470296Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752813008616_ef36",
+      "conversation_id": "conv_1752812974005_43d0",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm connecting you with a human agent right now. Please wait a moment.",
+      "message_type": "text",
+      "created_at": "2025-07-18T04:30:08.616567Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752817011232_67e4",
+      "conversation_id": "conv_1752817011232_a940",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi there!\nI need some assistance in booking classes.",
+      "message_type": "text",
+      "created_at": "2025-07-18T05:36:51.232702Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752817018301_5d69",
+      "conversation_id": "conv_1752817011232_a940",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj!  I can help with that. What days and times work best for you?",
+      "message_type": "text",
+      "created_at": "2025-07-18T05:36:58.301754Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752817066306_9f66",
+      "conversation_id": "conv_1752817011232_a940",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Connect me with human agent please?",
+      "message_type": "text",
+      "created_at": "2025-07-18T05:37:46.306468Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752817066333_5ea8",
+      "conversation_id": "conv_1752817011232_a940",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm connecting you with a human agent right now. Please wait a moment.",
+      "message_type": "text",
+      "created_at": "2025-07-18T05:37:46.333900Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752825024844_8ff0",
+      "conversation_id": "conv_1752825024826_4ddf",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "problem with my teacher",
+      "message_type": "text",
+      "created_at": "2025-07-18T07:50:24.844592Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752825033771_6af1",
+      "conversation_id": "conv_1752825024826_4ddf",
+      "sender_id": "user_7c0a98b0",
+      "sender_type": "user",
+      "content": "hello",
+      "message_type": "text",
+      "created_at": "2025-07-18T07:50:33.771621Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752825187573_f95b",
+      "conversation_id": "conv_1752825187567_f7d0",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi sir",
+      "message_type": "text",
+      "created_at": "2025-07-18T07:53:07.573964Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752825498789_12eb",
+      "conversation_id": "conv_1752825187567_f7d0",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-18T07:58:18.789399Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752830329254_3055",
+      "conversation_id": "conv_1752830329252_8301",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi there!",
+      "message_type": "text",
+      "created_at": "2025-07-18T09:18:49.254668Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752830338151_7950",
+      "conversation_id": "conv_1752830329252_8301",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj!  How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-18T09:18:58.151525Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752830347036_dc06",
+      "conversation_id": "conv_1752830329252_8301",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "how are you doing?",
+      "message_type": "text",
+      "created_at": "2025-07-18T09:19:07.036880Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752830355389_9c31",
+      "conversation_id": "conv_1752830329252_8301",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thanks! How can I assist you today?",
+      "message_type": "text",
+      "created_at": "2025-07-18T09:19:15.390627Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752835270663_6495",
+      "conversation_id": "conv_1752835270660_d844",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-07-18T10:41:10.663265Z",
+      "read": false
+    },
+    {
+      "id": "msg_1752835271764_c866",
+      "conversation_id": "conv_1752835270660_d844",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! I'm Ari, your Interactly assistant. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-18T10:41:11.764249Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075270291_2940",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Hi there!",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:21:10.291763Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075278441_5e5a",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hi Tanuj!  How can I help you today?",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:21:18.441412Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075292536_e48e",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "How are you doing today?",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:21:32.536480Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075298502_d42c",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "I'm doing great, thanks! How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:21:38.502246Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075309148_1f68",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "I need some assitance in booking a class?",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:21:49.148583Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075315387_2707",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Sure!  Go to the Interactly Student Portal to schedule a class with a native English teacher.  Let me know if you have trouble accessing it.",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:21:55.396727Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075326210_1e5b",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "can you tell steps pelase?",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:06.210648Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075332374_bb72",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "1. Log in to the Interactly Student Portal.\n2. Navigate to the scheduling section.\n3. Select a teacher and available time slot.\n4. Confirm your booking.",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:12.383290Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075339607_2c26",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "Okay thanks!",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:19.607339Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075345537_2d8c",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "You're welcome!  Is there anything else I can help you with today?",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:25.537072Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075351523_5f0b",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "It seems you need additional help. I've connected you with a human agent who will help you soon.",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:31.523652Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075351567_9ab8",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "user_16bf4c73",
+      "sender_type": "user",
+      "content": "No Thanks you!",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:31.567939Z",
+      "read": false
+    },
+    {
+      "id": "msg_1753075351705_81ee",
+      "conversation_id": "conv_1753075270275_3374",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "It seems you need additional help. I've connected you with a human agent who will help you soon.",
+      "message_type": "text",
+      "created_at": "2025-07-21T05:22:31.705895Z",
+      "read": false
+    },
+    {
+      "id": "msg_1756118874072_4159",
+      "conversation_id": "conv_1756118874065_18d3",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "📚 I can't access my class",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:47:54.072709Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118889516_40c4",
+      "conversation_id": "conv_1756118874065_18d3",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Check your student portal login details. If the problem persists, contact Interactly support for assistance.",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:09.516676Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118894578_e80f",
+      "conversation_id": "conv_1756118874065_18d3",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Did I answer your question correctly? 🤔\n\n**Yes, resolved** - Perfect, glad I could help\n**Talk to human** - I'll connect you with an agent",
+      "message_type": "satisfaction_check",
+      "created_at": "2025-08-25T10:48:14.578818Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118899087_7ba7",
+      "conversation_id": "conv_1756118874065_18d3",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:19.087589Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118899779_1967",
+      "conversation_id": "conv_1756118874065_18d3",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! 👋 I'm Ari, your Interactly assistant. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:19.780974Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118921108_2b7d",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "hi",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:41.108501Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118921738_5d49",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Hello Tanuj! 👋 I'm Ari, your Interactly assistant. How can I help you?",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:41.738300Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118931332_9ae8",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "I am facing some issue",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:51.332536Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118932065_37cb",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "🔧 Technical issues happen - let's get this sorted!\n\n• Try refreshing the page first\n• Clear your browser cache\n• Check if other websites work normally\n• Try a different browser\n\n💻 These basic steps resolve most technical issues!",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:52.065099Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118936344_459b",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "ok sorted",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:56.344369Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118937813_8ee8",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Great. Is there anything else I can help you with today.",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:48:57.813446Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118943050_4c99",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "thanks!",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:49:03.050690Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756118944369_f70a",
+      "conversation_id": "conv_1756118921105_4ea8",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "You're welcome. Is there anything else I can assist you with.",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:49:04.369808Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756119029188_ae62",
+      "conversation_id": "conv_1756119029182_d634",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "📚 I can't access my class",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:50:29.188941Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756119030514_db5c",
+      "conversation_id": "conv_1756119029182_d634",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Check your student portal login details. If the problem persists, contact Interactly support for assistance.",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:50:30.514980Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756119034590_9c4d",
+      "conversation_id": "conv_1756119029182_d634",
+      "sender_id": "user_dfd0058e",
+      "sender_type": "user",
+      "content": "ok",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:50:34.590541Z",
+      "read": false,
+      "attachments": []
+    },
+    {
+      "id": "msg_1756119035922_bc64",
+      "conversation_id": "conv_1756119029182_d634",
+      "sender_id": "ai_assistant",
+      "sender_type": "admin",
+      "content": "Okay, let me know if you need further assistance.",
+      "message_type": "text",
+      "created_at": "2025-08-25T10:50:35.923546Z",
+      "read": false,
+      "attachments": []
+    }
+  ]
+}

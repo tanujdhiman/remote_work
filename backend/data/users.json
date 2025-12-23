@@ -1,0 +1,313 @@
+{
+  "users": [
+    {
+      "id": "user_1",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "avatar": "https://ui-avatars.com/api/?name=John+Doe&background=0D8ABC&color=fff",
+      "status": "offline",
+      "created_at": "2024-01-15T10:30:00Z",
+      "last_seen": "2025-07-15T05:25:51.033571Z",
+      "properties": {
+        "plan": "Pro",
+        "company": "Tech Corp",
+        "location": "New York, US",
+        "signup_date": "2024-01-15"
+      },
+      "tags": [
+        "vip",
+        "enterprise"
+      ],
+      "unread_count": 2
+    },
+    {
+      "id": "user_2",
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "avatar": "https://ui-avatars.com/api/?name=Jane+Smith&background=FF6B6B&color=fff",
+      "status": "away",
+      "created_at": "2024-01-16T09:15:00Z",
+      "last_seen": "2024-01-19T11:45:00Z",
+      "properties": {
+        "plan": "Basic",
+        "company": "Startup Inc",
+        "location": "San Francisco, US",
+        "signup_date": "2024-01-16"
+      },
+      "tags": [
+        "trial"
+      ],
+      "unread_count": 0
+    },
+    {
+      "id": "user_3",
+      "name": "Mike Johnson",
+      "email": "mike@example.com",
+      "avatar": "https://ui-avatars.com/api/?name=Mike+Johnson&background=4ECDC4&color=fff",
+      "status": "offline",
+      "created_at": "2024-01-17T16:20:00Z",
+      "last_seen": "2024-01-18T08:30:00Z",
+      "properties": {
+        "plan": "Enterprise",
+        "company": "Big Corp",
+        "location": "London, UK",
+        "signup_date": "2024-01-17"
+      },
+      "tags": [
+        "enterprise",
+        "priority"
+      ],
+      "unread_count": 1
+    },
+    {
+      "name": "Tanuj",
+      "email": "abc@tanuj.com",
+      "avatar": "https://ui-avatars.com/api/?name=Tanuj&size=40&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-14T15:05:19.484974Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_6887d196",
+      "created_at": "2025-07-14T15:05:19.484974Z",
+      "last_seen": "2025-07-14T15:39:06.905500Z"
+    },
+    {
+      "name": "Tanuj",
+      "email": "tanujdhiman246@gmail.com",
+      "avatar": "https://ui-avatars.com/api/?name=Tanuj&size=40&background=4ECDC4&color=fff",
+      "status": "online",
+        "properties": {
+        "plan": "Basic",
+        "company": "Interactly",
+        "signup_date": "2025-07-14T15:39:26.905120Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_ef1e7e1d",
+      "created_at": "2025-07-14T15:39:26.906887Z",
+      "last_seen": "2025-07-15T02:53:31.453974Z"
+    },
+    {
+      "name": "Manu",
+      "email": "manu@gmail.com",
+      "avatar": "https://ui-avatars.com/api/?name=Manu&size=40&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T03:45:57.173825Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_6294d2b0",
+      "created_at": "2025-07-15T03:45:57.175852Z",
+      "last_seen": "2025-07-15T03:47:50.947112Z"
+    },
+    {
+      "name": "Mani",
+      "email": "mani@gmail.com",
+      "avatar": "https://ui-avatars.com/api/?name=Mani&size=40&background=4ECDC4&color=fff",
+      "status": "online",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T03:48:10.601702Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_0ce98bf7",
+      "created_at": "2025-07-15T03:48:10.603282Z",
+      "last_seen": "2025-07-15T03:48:10.603282Z"
+    },
+    {
+      "name": "Rany",
+      "email": "rany@gmail.com",
+      "avatar": "https://ui-avatars.com/api/?name=Rany&size=40&background=4ECDC4&color=fff",
+      "status": "online",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T03:49:45.387294Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_08e82417",
+      "created_at": "2025-07-15T03:49:45.388889Z",
+      "last_seen": "2025-07-15T03:49:45.388889Z"
+    },
+    {
+      "name": "Alex",
+  "email": "alex@interactly.com",
+      "avatar": "https://ui-avatars.com/api/?name=Alex&size=40&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T03:53:15.178238Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_87fe8157",
+      "created_at": "2025-07-15T03:53:15.178238Z",
+      "last_seen": "2025-07-15T03:59:04.116426Z"
+    },
+    {
+      "name": "Captain",
+      "email": "captain@gmail.com",
+      "password": "Captain@12345",
+      "avatar": "https://ui-avatars.com/api/?name=Captain&size=40&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T03:59:51.414190Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_d5c86544",
+      "created_at": "2025-07-15T03:59:51.414190Z",
+      "last_seen": "2025-07-16T08:24:56.340327Z"
+    },
+    {
+      "name": "India",
+      "email": "india@gmail.com",
+      "password": "India@12345",
+      "avatar": "https://ui-avatars.com/api/?name=India&size=40&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T04:04:25.848697Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_ef722647",
+      "created_at": "2025-07-15T04:04:25.848697Z",
+      "last_seen": "2025-07-15T05:25:02.750900Z"
+    },
+    {
+      "name": "test-f1",
+      "email": "test@gmail.com",
+      "password": "test12345",
+      "avatar": "https://ui-avatars.com/api/?name=test-f1&size=40&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-15T06:56:04.360908Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "unread_count": 0,
+      "id": "user_7c0a98b0",
+      "created_at": "2025-07-15T06:56:04.360908Z",
+      "last_seen": "2025-07-18T08:39:41.705872Z"
+    },
+    {
+      "name": "Tanuj",
+      "email": "tanuj@8seva.com",
+      "password": "12345",
+      "avatar": "https://ui-avatars.com/api/?name=Tanuj&size=80&background=4ECDC4&color=fff",
+      "status": "online",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-16T17:51:26.628975Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "id": "user_16bf4c73",
+      "created_at": "2025-07-16T17:51:26.628975Z",
+      "last_seen": "2025-07-21T05:22:33.490460Z"
+    },
+    {
+      "name": "8Seva",
+      "email": "8seva@8seva.com",
+      "password": "12345",
+      "avatar": "https://ui-avatars.com/api/?name=8Seva&size=80&background=FF6B6B&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-07-17T17:57:23.059241Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "id": "user_0bbb1a67",
+      "created_at": "2025-07-17T17:57:23.059241Z",
+      "last_seen": "2025-07-18T04:42:35.571738Z"
+    },
+    {
+      "name": "Tanuj",
+      "email": "tanuj@abc.com",
+      "password": "12345",
+      "avatar": "https://ui-avatars.com/api/?name=Tanuj&size=80&background=4ECDC4&color=fff",
+      "status": "offline",
+      "properties": {
+        "plan": "Basic",
+        "company": "",
+        "signup_date": "2025-08-25T10:47:01.503750Z"
+      },
+      "tags": [
+        "new_user"
+      ],
+      "id": "user_dfd0058e",
+      "created_at": "2025-08-25T10:47:01.505806Z",
+      "last_seen": "2025-08-25T10:50:02.057320Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": "admin_1",
+      "name": "Admin User",
+      "email": "admin@company.com",
+      "password": "admin123",
+      "avatar": "https://ui-avatars.com/api/?name=Admin+User&background=845EC2&color=fff",
+      "role": "admin",
+      "created_at": "2024-01-01T00:00:00Z",
+      "permissions": [
+        "read",
+        "write",
+        "delete",
+        "manage_users",
+        "manage_campaigns"
+      ]
+    },
+    {
+      "id": "agent_1",
+      "name": "Support Agent",
+      "email": "agent@company.com",
+      "avatar": "https://ui-avatars.com/api/?name=Support+Agent&background=F7931E&color=fff",
+      "role": "agent",
+      "created_at": "2024-01-02T00:00:00Z",
+      "permissions": [
+        "read",
+        "write",
+        "manage_conversations"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "campaigns": [
+    {
+      "id": "campaign_1",
+      "name": "Welcome Series",
+      "type": "email",
+      "status": "active",
+      "subject": "Welcome to Our Platform! 🎉",
+      "content": "Hi {{name}}, welcome to our platform! We're excited to have you on board. Here's what you can do next: 1. Complete your profile 2. Explore our features 3. Join our community. If you have any questions, don't hesitate to reach out!",
+      "trigger": "user_signup",
+      "target_audience": "new_users",
+      "created_at": "2024-01-10T09:00:00Z",
+      "updated_at": "2024-01-10T09:00:00Z",
+      "sent_count": 156,
+      "opened_count": 98,
+      "clicked_count": 34,
+      "schedule": null,
+      "tags": [
+        "welcome",
+        "onboarding"
+      ]
+    },
+    {
+      "id": "campaign_2",
+      "name": "Feature Announcement",
+      "type": "in_app",
+      "status": "active",
+      "subject": "New Feature: Dark Mode Available!",
+      "content": "We've just released dark mode! You can now switch between light and dark themes in your settings. Try it out and let us know what you think!",
+      "trigger": "manual",
+      "target_audience": "all_users",
+      "created_at": "2024-01-15T14:00:00Z",
+      "updated_at": "2024-01-15T14:00:00Z",
+      "sent_count": 324,
+      "opened_count": 201,
+      "clicked_count": 87,
+      "schedule": null,
+      "tags": [
+        "feature",
+        "announcement"
+      ]
+    },
+    {
+      "id": "campaign_3",
+      "name": "Trial Expiration Reminder",
+      "type": "email",
+      "status": "active",
+      "subject": "Your trial expires in 3 days",
+      "content": "Hi {{name}}, your trial period expires in 3 days. Don't lose access to all our amazing features! Upgrade to a paid plan today and continue enjoying our platform. Use code TRIAL20 for 20% off your first month.",
+      "trigger": "trial_expiring",
+      "target_audience": "trial_users",
+      "created_at": "2024-01-12T10:30:00Z",
+      "updated_at": "2024-01-12T10:30:00Z",
+      "sent_count": 45,
+      "opened_count": 32,
+      "clicked_count": 12,
+      "schedule": null,
+      "tags": [
+        "trial",
+        "conversion"
+      ]
+    },
+    {
+      "id": "campaign_4",
+      "name": "Monthly Newsletter",
+      "type": "email",
+      "status": "scheduled",
+      "subject": "Your Monthly Platform Update",
+      "content": "Here's what's new this month: New features, bug fixes, and upcoming events. We've also included some tips to help you get the most out of our platform. Don't forget to check out our knowledge base for more helpful articles!",
+      "trigger": "scheduled",
+      "target_audience": "all_users",
+      "created_at": "2024-01-20T12:00:00Z",
+      "updated_at": "2024-01-20T12:00:00Z",
+      "sent_count": 0,
+      "opened_count": 0,
+      "clicked_count": 0,
+      "schedule": "2024-02-01T10:00:00Z",
+      "tags": [
+        "newsletter",
+        "monthly"
+      ]
+    },
+    {
+      "id": "campaign_5",
+      "name": "Feedback Request",
+      "type": "in_app",
+      "status": "paused",
+      "subject": "How are we doing?",
+      "content": "We value your feedback! Please take a moment to rate your experience with our platform. Your input helps us improve and serve you better. It only takes 2 minutes!",
+      "trigger": "after_30_days",
+      "target_audience": "active_users",
+      "created_at": "2024-01-18T15:20:00Z",
+      "updated_at": "2024-01-19T09:15:00Z",
+      "sent_count": 89,
+      "opened_count": 56,
+      "clicked_count": 23,
+      "schedule": null,
+      "tags": [
+        "feedback",
+        "survey"
+      ]
+    },
+    {
+      "name": "Campaign Check 1 - Tanuj",
+      "type": "email",
+      "subject": "Welcome",
+      "content": "hi check ",
+      "target_audience": "selected_users",
+      "selected_users": [
+        "user_ef1e7e1d"
+      ],
+      "audience_filters": {},
+      "tags": [],
+      "priority": "urgent",
+      "send_immediately": true,
+      "schedule_datetime": "",
+      "status": "draft",
+      "trigger": "manual",
+      "id": "campaign_7f0ac3f1",
+      "created_at": "2025-07-18T11:23:43.213624Z",
+      "updated_at": "2025-07-18T11:23:43.213624Z",
+      "sent_count": 0,
+      "opened_count": 0,
+      "clicked_count": 0
+    },
+    {
+      "name": "Tanuj-2",
+      "type": "email",
+      "subject": "456",
+      "content": "hi {{name}}, this is the check email.",
+      "target_audience": "selected_users",
+      "selected_users": [
+        "user_ef1e7e1d"
+      ],
+      "audience_filters": {},
+      "tags": [],
+      "priority": "medium",
+      "send_immediately": true,
+      "schedule_datetime": "",
+      "status": "sent",
+      "trigger": "manual",
+      "id": "campaign_9db8bda1",
+      "created_at": "2025-07-18T11:28:59.569222Z",
+      "updated_at": "2025-07-18T11:29:19.321365Z",
+      "sent_count": 1,
+      "opened_count": 0,
+      "clicked_count": 0,
+      "sent_at": "2025-07-18T11:29:19.321365Z",
+      "last_sent_results": {
+        "campaign_id": "campaign_9db8bda1",
+        "total_users": 1,
+        "sent_count": 1,
+        "failed_count": 0,
+        "errors": [],
+        "sent_users": [
+          {
+            "user_id": "user_ef1e7e1d",
+            "email": "tanujdhiman246@gmail.com",
+            "sent_at": "2025-07-18T11:29:19.321365Z"
+          }
+        ],
+        "failed_users": []
+      }
+    },
+    {
+      "name": "tanuj_34",
+      "type": "email",
+      "subject": "6993",
+      "content": "Hi {{name}}, this is the testing email",
+      "target_audience": "selected_users",
+      "selected_users": [
+        "user_ef1e7e1d"
+      ],
+      "audience_filters": {},
+      "tags": [],
+      "priority": "medium",
+      "send_immediately": true,
+      "schedule_datetime": "",
+      "status": "sent",
+      "trigger": "manual",
+      "id": "campaign_0f89f2db",
+      "created_at": "2025-07-18T11:32:58.901864Z",
+      "updated_at": "2025-07-18T11:33:13.087177Z",
+      "sent_count": 1,
+      "opened_count": 0,
+      "clicked_count": 0,
+      "sent_at": "2025-07-18T11:33:13.087177Z",
+      "last_sent_results": {
+        "campaign_id": "campaign_0f89f2db",
+        "total_users": 1,
+        "sent_count": 1,
+        "failed_count": 0,
+        "errors": [],
+        "sent_users": [
+          {
+            "user_id": "user_ef1e7e1d",
+            "email": "tanujdhiman246@gmail.com",
+            "sent_at": "2025-07-18T11:33:13.087177Z"
+          }
+        ],
+        "failed_users": []
+      }
+    }
+  ],
+  "templates": [
+    {
+      "id": "template_1",
+      "name": "Welcome Email",
+      "type": "email",
+      "subject": "Welcome to {{company_name}}!",
+      "content": "Hi {{name}}, welcome to {{company_name}}! We're thrilled to have you join us. Here's how to get started: {{getting_started_steps}}. If you need help, contact us at {{support_email}}.",
+      "variables": [
+        "name",
+        "company_name",
+        "getting_started_steps",
+        "support_email"
+      ],
+      "created_at": "2024-01-08T10:00:00Z"
+    },
+    {
+      "id": "template_2",
+      "name": "Feature Announcement",
+      "type": "in_app",
+      "subject": "New Feature: {{feature_name}}",
+      "content": "We've just released {{feature_name}}! {{feature_description}} Try it out and let us know what you think!",
+      "variables": [
+        "feature_name",
+        "feature_description"
+      ],
+      "created_at": "2024-01-08T10:30:00Z"
+    },
+    {
+      "id": "template_3",
+      "name": "Payment Reminder",
+      "type": "email",
+      "subject": "Payment Due: {{amount}}",
+      "content": "Hi {{name}}, your payment of {{amount}} is due on {{due_date}}. Please update your payment method if needed: {{payment_link}}",
+      "variables": [
+        "name",
+        "amount",
+        "due_date",
+        "payment_link"
+      ],
+      "created_at": "2024-01-08T11:00:00Z"
+    }
+  ]
+}
